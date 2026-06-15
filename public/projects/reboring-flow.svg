@@ -1,0 +1,10 @@
+<svg width="600" height="420" viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="420" rx="28" fill="#081321"/>
+  <rect x="54" y="90" width="112" height="100" rx="22" fill="#13283F"/>
+  <rect x="244" y="90" width="112" height="100" rx="22" fill="#13283F"/>
+  <rect x="434" y="90" width="112" height="100" rx="22" fill="#13283F"/>
+  <path d="M166 140H244" stroke="#69B4FF" stroke-width="12" stroke-linecap="round"/>
+  <path d="M356 140H434" stroke="#69B4FF" stroke-width="12" stroke-linecap="round"/>
+  <rect x="108" y="246" width="384" height="92" rx="24" fill="#FF9B54" fill-opacity=".1" stroke="#FF9B54"/>
+  <text x="64" y="58" fill="#E2ECFF" font-size="28" font-family="Arial">Manufacturing Flow</text>
+</svg>

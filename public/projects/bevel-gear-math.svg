@@ -1,0 +1,7 @@
+<svg width="600" height="420" viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="420" rx="28" fill="#081321"/>
+  <rect x="70" y="70" width="460" height="280" rx="26" fill="#0D1D31" stroke="#69B4FF" stroke-opacity=".28"/>
+  <text x="100" y="140" fill="#69B4FF" font-size="26" font-family="Arial">m = d / z</text>
+  <text x="100" y="196" fill="#FF9B54" font-size="26" font-family="Arial">tan φ = b / a</text>
+  <text x="100" y="252" fill="#E2ECFF" font-size="26" font-family="Arial">Design checks + tooth ratio validation</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg width="600" height="420" viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="420" rx="28" fill="#081321"/>
+  <path d="M102 310C162 124 446 122 488 266C506 328 426 356 320 332C232 310 194 280 102 310Z" fill="#0D1D31" stroke="#69B4FF" stroke-width="8"/>
+  <path d="M156 280C210 196 358 190 426 258" stroke="#FF9B54" stroke-width="10" stroke-linecap="round"/>
+  <text x="72" y="80" fill="#E2ECFF" font-size="28" font-family="Arial">Track Testing Layout</text>
+</svg>

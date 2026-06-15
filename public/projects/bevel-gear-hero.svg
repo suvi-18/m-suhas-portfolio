@@ -1,0 +1,8 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="40" fill="#07111F"/>
+  <circle cx="430" cy="420" r="180" fill="#69B4FF" fill-opacity=".12" stroke="#69B4FF" stroke-width="10"/>
+  <circle cx="740" cy="420" r="140" fill="#FF9B54" fill-opacity=".10" stroke="#FF9B54" stroke-width="10"/>
+  <path d="M430 240V600M250 420H610M740 280V560M600 420H880" stroke="#1B3552" stroke-width="12"/>
+  <text x="140" y="720" fill="#E2ECFF" font-size="52" font-family="Arial">Bevel Gear Mechanism Design</text>
+  <text x="140" y="780" fill="#93A4BF" font-size="28" font-family="Arial">Calculated geometry, CAD modeling, and validation</text>
+</svg>

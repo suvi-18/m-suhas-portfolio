@@ -1,0 +1,12 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="40" fill="#07111F"/>
+  <rect x="70" y="70" width="1060" height="760" rx="32" fill="#10243C" stroke="#69B4FF" stroke-opacity=".35"/>
+  <rect x="120" y="130" width="380" height="240" rx="24" fill="#0B1728" stroke="#69B4FF" stroke-opacity=".35"/>
+  <rect x="540" y="130" width="500" height="80" rx="20" fill="#102D4D"/>
+  <rect x="540" y="240" width="500" height="80" rx="20" fill="#13283F"/>
+  <rect x="540" y="350" width="500" height="250" rx="24" fill="#0B1728" stroke="#FF9B54" stroke-opacity=".35"/>
+  <circle cx="310" cy="520" r="120" fill="#69B4FF" fill-opacity=".12" stroke="#69B4FF"/>
+  <path d="M230 560L280 500L325 535L400 450" stroke="#FF9B54" stroke-width="14" stroke-linecap="round"/>
+  <text x="120" y="700" fill="#E2ECFF" font-size="52" font-family="Arial">Fixture Analysis System</text>
+  <text x="120" y="760" fill="#93A4BF" font-size="28" font-family="Arial">Automated comparison, diagnostics, and replacement insights</text>
+</svg>

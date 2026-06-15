@@ -1,0 +1,10 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" rx="40" fill="#07111F"/>
+  <rect x="150" y="460" width="900" height="70" rx="22" fill="#13283F"/>
+  <rect x="220" y="380" width="140" height="80" rx="24" fill="#69B4FF" fill-opacity=".22" stroke="#69B4FF"/>
+  <rect x="860" y="360" width="120" height="100" rx="24" fill="#FF9B54" fill-opacity=".16" stroke="#FF9B54"/>
+  <circle cx="470" cy="494" r="64" fill="#0D1D31" stroke="#69B4FF" stroke-width="10"/>
+  <circle cx="720" cy="494" r="64" fill="#0D1D31" stroke="#69B4FF" stroke-width="10"/>
+  <text x="150" y="720" fill="#E2ECFF" font-size="52" font-family="Arial">Wood Turning Lathe</text>
+  <text x="150" y="780" fill="#93A4BF" font-size="28" font-family="Arial">Fabrication with integrated speed control</text>
+</svg>

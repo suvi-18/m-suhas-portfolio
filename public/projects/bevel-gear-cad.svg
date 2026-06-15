@@ -1,0 +1,6 @@
+<svg width="600" height="420" viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="420" rx="28" fill="#081321"/>
+  <circle cx="238" cy="212" r="110" fill="#69B4FF" fill-opacity=".12" stroke="#69B4FF" stroke-width="8"/>
+  <circle cx="394" cy="214" r="74" fill="#FF9B54" fill-opacity=".12" stroke="#FF9B54" stroke-width="8"/>
+  <text x="64" y="84" fill="#E2ECFF" font-size="28" font-family="Arial">CAD Geometry Study</text>
+</svg>

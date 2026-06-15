@@ -1,0 +1,7 @@
+<svg width="600" height="420" viewBox="0 0 600 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="420" rx="28" fill="#081321"/>
+  <rect x="142" y="170" width="316" height="74" rx="28" fill="#13283F" stroke="#69B4FF" stroke-opacity=".28"/>
+  <circle cx="194" cy="276" r="40" fill="#0D1D31" stroke="#FF9B54" stroke-width="8"/>
+  <circle cx="406" cy="276" r="40" fill="#0D1D31" stroke="#FF9B54" stroke-width="8"/>
+  <text x="74" y="90" fill="#E2ECFF" font-size="28" font-family="Arial">Chassis and Wheelbase Study</text>
+</svg>
